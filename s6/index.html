@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Friends | Numbers and Colours</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <button id="menu" type="button" aria-haspopup="dialog">☰ Menu</button>
+    <span class="brand">Our Friends</span>
+    <button id="fullscreen" type="button">⛶ Full screen</button>
+  </header>
+  <main id="app"></main>
+  <nav aria-label="Activity navigation">
+    <button id="back" type="button">← Back</button>
+    <span id="progress" aria-live="polite"></span>
+    <button id="next" type="button">Next →</button>
+  </nav>
+  <dialog id="chapters" aria-labelledby="menu-title">
+    <form method="dialog"><button class="close" aria-label="Close menu">×</button></form>
+    <h2 id="menu-title">Activities</h2>
+    <div id="chapter-list"></div>
+  </dialog>
+  <div id="effects" aria-hidden="true"></div>
+</body>
+</html>
