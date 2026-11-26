@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e27">
+  <title>Fruit Market | Week 7</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="art.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <button id="menu" type="button" class="control" aria-haspopup="dialog">Menu</button>
+    <span class="brand"><span class="brand-icon" aria-hidden="true"></span>Fruit Market</span>
+    <button id="fullscreen" type="button" class="control">Full screen</button>
+  </header>
+  <main id="stage" class="stage" aria-label="Fruit Market activity"></main>
+  <nav class="navigation" aria-label="Activity navigation">
+    <button id="back" type="button" class="control">Back</button>
+    <span id="step" class="step"></span>
+    <button id="next" type="button" class="control primary">Next</button>
+  </nav>
+  <dialog id="chapters" aria-labelledby="menu-title">
+    <form method="dialog"><button class="close control" aria-label="Close menu">×</button></form>
+    <h2 id="menu-title">Fruit Market</h2>
+    <div id="chapter-list"></div>
+  </dialog>
+</body>
+</html>
