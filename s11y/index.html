@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10293b">
+  <title>Sports Day</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="content.js"></script>
+  <script defer src="actions.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="toolbar">
+    <button id="menu" class="button" type="button" aria-haspopup="dialog">Menu</button>
+    <span class="brand">Sports Day</span>
+    <button id="fullscreen" class="button" type="button">Full screen</button>
+  </header>
+  <main id="stage" aria-label="Sports Day lesson"></main>
+  <nav class="toolbar" aria-label="Lesson navigation">
+    <button id="back" class="button" type="button">Back</button>
+    <span id="progress"></span>
+    <button id="next" class="button primary" type="button">Next</button>
+  </nav>
+  <dialog id="chapters" aria-labelledby="chapter-heading">
+    <form method="dialog"><button class="button close" aria-label="Close menu">×</button></form>
+    <h2 id="chapter-heading">Sports Day</h2>
+    <div id="chapter-list"></div>
+  </dialog>
+</body>
+</html>
